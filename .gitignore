@@ -13,3 +13,6 @@ desktop.ini
 # Misc
 node_modules/
 .env
+
+# Build artifacts
+*.apk
