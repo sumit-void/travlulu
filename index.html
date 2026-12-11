@@ -3,6 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#06060a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Travlulu">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.json">
 <title>Travlulu - Mumbai Places Explorer</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <style>
@@ -419,6 +425,7 @@ document.getElementById("rV").onclick=()=>{cR();oM(pk.id)};document.getElementBy
 }
 
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){cM();cR();}if(e.key==="/"&&!e.ctrlKey&&document.activeElement.tagName!=="INPUT"){e.preventDefault();document.getElementById("si").focus();}});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}
 init();
 </script>
 </body>
